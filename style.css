@@ -34,3 +34,7 @@ li::marker { color: var(--accent); }
 a { color: var(--accent); font-weight: 600; }
 nav { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 footer { text-align: center; color: var(--muted); font-size: 14px; }
+
+/* The official App Store badge: shown as it is, at least 40px tall. */
+.store { display: inline-block; }
+.store img, .hero .store img { height: 54px; width: auto; max-width: none; display: block; margin: 0 auto; }
